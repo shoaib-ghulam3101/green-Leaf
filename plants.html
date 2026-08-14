@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GreenLeaf Nursery | Plants for Your Home</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                🌿 Green<span>Leaf</span>
+            </div>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#plants">Plants</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">🌱 Welcome to GreenLeaf Nursery</p>
+
+            <h1>
+                Bring Nature
+                <span>Into Your Home</span>
+            </h1>
+
+            <p>
+                Beautiful plants, flowers and trees to make
+                your home and garden fresh, green and beautiful.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#plants" class="btn primary-btn">
+                    Explore Plants
+                </a>
+
+                <a href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20want%20to%20know%20about%20your%20plants."
+                   class="btn whatsapp-btn"
+                   target="_blank">
+                    💬 WhatsApp Us
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="plant-circle">
+                🌿
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-icon">🌱</div>
+            <h3>Healthy Plants</h3>
+            <p>Fresh and healthy plants carefully grown in our nursery.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">🚚</div>
+            <h3>Easy Delivery</h3>
+            <p>Contact us to know about plant delivery in your area.</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">💚</div>
+            <h3>Best Quality</h3>
+            <p>Quality plants at affordable prices for everyone.</p>
+        </div>
+
+    </section>
+
+
+    <!-- PLANTS SECTION -->
+    <section class="plants-section" id="plants">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Popular Plants 🌿</h2>
+            <span>
+                Choose your favourite plants and make your space greener.
+            </span>
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="plantSearch"
+                placeholder="🔍 Search plants..."
+                onkeyup="searchPlants()"
+            >
+        </div>
+
+
+        <div class="plant-container" id="plantContainer">
+
+            <!-- Plant 1 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🌵
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Indoor Plant</span>
+
+                    <h3>Snake Plant</h3>
+
+                    <p>
+                        Easy to maintain and perfect for indoor spaces.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹299</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Snake%20Plant%20-%20₹299."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Plant 2 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🌱
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Indoor Plant</span>
+
+                    <h3>Money Plant</h3>
+
+                    <p>
+                        A beautiful low-maintenance plant for your home.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹199</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Money%20Plant%20-%20₹199."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Plant 3 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🌺
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Flower Plant</span>
+
+                    <h3>Rose Plant</h3>
+
+                    <p>
+                        Beautiful flowering plant for your garden.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹249</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Rose%20Plant%20-%20₹249."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Plant 4 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🌴
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Outdoor Plant</span>
+
+                    <h3>Areca Palm</h3>
+
+                    <p>
+                        Give your home a tropical and fresh appearance.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹599</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Areca%20Palm%20-%20₹599."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Plant 5 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🌸
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Flower Plant</span>
+
+                    <h3>Jasmine Plant</h3>
+
+                    <p>
+                        Fragrant flowers that add beauty to your garden.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹299</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Jasmine%20Plant%20-%20₹299."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Plant 6 -->
+            <div class="plant-card">
+
+                <div class="plant-image">
+                    🍃
+                </div>
+
+                <div class="plant-info">
+                    <span class="category">Outdoor Plant</span>
+
+                    <h3>Hibiscus</h3>
+
+                    <p>
+                        Bright and colourful flowers for your garden.
+                    </p>
+
+                    <div class="plant-bottom">
+                        <strong>₹199</strong>
+
+                        <a
+                            href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20am%20interested%20in%20Hibiscus%20Plant%20-%20₹199."
+                            target="_blank"
+                            class="order-btn">
+                            Enquire
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            🌳
+        </div>
+
+        <div class="about-content">
+
+            <p class="section-label">ABOUT OUR NURSERY</p>
+
+            <h2>Growing Plants,<br>Growing Happiness 💚</h2>
+
+            <p>
+                GreenLeaf Nursery is dedicated to providing healthy,
+                beautiful and affordable plants for homes, offices
+                and gardens.
+            </p>
+
+            <p>
+                From indoor plants to flowering plants and outdoor
+                trees, we have a variety of plants to make your
+                surroundings greener.
+            </p>
+
+            <div class="about-points">
+                <div>✓ Healthy Plants</div>
+                <div>✓ Affordable Prices</div>
+                <div>✓ Friendly Service</div>
+                <div>✓ Quality Guarantee</div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+            <p>OUR NURSERY</p>
+            <h2>Green Gallery 📸</h2>
+            <span>Take a look at our beautiful plants.</span>
+        </div>
+
+        <div class="gallery">
+
+            <div class="gallery-item">🌿<span>Plants</span></div>
+            <div class="gallery-item">🌺<span>Flowers</span></div>
+            <div class="gallery-item">🌱<span>Indoor Plants</span></div>
+            <div class="gallery-item">🌳<span>Garden Plants</span></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Contact Our Nursery 📞</h2>
+            <span>Have questions? We would love to hear from you.</span>
+        </div>
+
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <div class="contact-item">
+                    <div>📍</div>
+                    <div>
+                        <h3>Visit Us</h3>
+                        <p>Your Nursery Address<br>Your City, Andhra Pradesh</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div>📞</div>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>+91 98765 43210</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div>💬</div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>Chat with us for plant enquiries.</p>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>Want to buy a plant?</h3>
+
+                <p>
+                    Send us a message on WhatsApp and ask about
+                    availability, prices and delivery.
+                </p>
+
+                <a
+                    href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery%2C%20I%20want%20to%20know%20about%20your%20plants."
+                    target="_blank"
+                    class="whatsapp-large">
+                    💬 Chat on WhatsApp
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <h2>🌿 GreenLeaf Nursery</h2>
+                <p>Making your world greener, one plant at a time.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#plants">Plants</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div>
+                <h3>Follow Us</h3>
+                <p>📷 Instagram</p>
+                <p>📘 Facebook</p>
+                <p>💬 WhatsApp</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 GreenLeaf Nursery. All Rights Reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP FLOATING BUTTON -->
+    <a
+        href="https://wa.me/919876543210?text=Hello%20GreenLeaf%20Nursery!"
+        class="floating-whatsapp"
+        target="_blank"
+        title="Chat on WhatsApp">
+        💬
+    </a>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
